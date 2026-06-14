@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SailSpec" xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1">
+  <trk>
+    <name>Track Two Sailing Example</name>
+    <trkseg>
+      <trkpt lat="42.892068" lon="-78.899256">
+        <time>2025-06-13T12:00:00Z</time>
+        <speed>8.3</speed>
+        <course>135.2</course>
+        <extensions>
+          <windSpeed>12.1</windSpeed>
+          <windDirection>210</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.889466" lon="-78.895724">
+        <time>2025-06-13T12:04:00Z</time>
+        <speed>10.9</speed>
+        <course>142.7</course>
+        <extensions>
+          <windSpeed>14.7</windSpeed>
+          <windDirection>205</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.887971" lon="-78.894153">
+        <time>2025-06-13T12:08:00Z</time>
+        <speed>12.4</speed>
+        <course>148.5</course>
+        <extensions>
+          <windSpeed>15.2</windSpeed>
+          <windDirection>200</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.887039" lon="-78.893404">
+        <time>2025-06-13T12:12:00Z</time>
+        <speed>14.8</speed>
+        <course>150.9</course>
+        <extensions>
+          <windSpeed>16.0</windSpeed>
+          <windDirection>198</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.886083" lon="-78.892803">
+        <time>2025-06-13T12:16:00Z</time>
+        <speed>16.7</speed>
+        <course>153.0</course>
+        <extensions>
+          <windSpeed>16.8</windSpeed>
+          <windDirection>195</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.885045" lon="-78.892712">
+        <time>2025-06-13T12:20:00Z</time>
+        <speed>18.1</speed>
+        <course>154.4</course>
+        <extensions>
+          <windSpeed>17.3</windSpeed>
+          <windDirection>192</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.883751" lon="-78.892845">
+        <time>2025-06-13T12:24:00Z</time>
+        <speed>19.6</speed>
+        <course>155.8</course>
+        <extensions>
+          <windSpeed>17.9</windSpeed>
+          <windDirection>190</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.883020" lon="-78.893072">
+        <time>2025-06-13T12:28:00Z</time>
+        <speed>21.0</speed>
+        <course>157.1</course>
+        <extensions>
+          <windSpeed>18.4</windSpeed>
+          <windDirection>188</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.877570" lon="-78.895605">
+        <time>2025-06-13T12:32:00Z</time>
+        <speed>22.5</speed>
+        <course>159.3</course>
+        <extensions>
+          <windSpeed>18.9</windSpeed>
+          <windDirection>185</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.874298" lon="-78.896894">
+        <time>2025-06-13T12:36:00Z</time>
+        <speed>23.8</speed>
+        <course>160.0</course>
+        <extensions>
+          <windSpeed>19.3</windSpeed>
+          <windDirection>183</windDirection>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

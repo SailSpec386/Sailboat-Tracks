@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SailSpec</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet" />
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+  <script>
+    window.MAPBOX_ACCESS_TOKEN = 'pk.eyJ1Ijoia2VubnkzODYzODYiLCJhIjoiY21xYnNxbms2MGxjZTJzcG5iZGZnam5ldSJ9.HyOdhpakaz8TQwBvqGL2jQ';
+    window.MAPBOX_STYLE = 'mapbox://styles/mapbox/satellite-streets-v11';
+  </script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="brand-row">
+        <div class="brand-logo">
+          <img src="logo.png" alt="SailSpec logo" id="site-logo" />
+        </div>
+        <div>
+          <h1>SailSpec</h1>
+          <p class="tagline">Race-ready sailboat tracking in one dashboard.</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#map-panel">Map</a>
+        <a href="#track-form-panel">Upload</a>
+        <a href="#track-list-panel">Tracks</a>
+        <a href="#compare-panel">Compare</a>
+      </nav>
+    </header>
+
+    <main class="page-layout">
+      <section class="panel map-panel" id="map-panel">
+        <div class="panel-title-row">
+          <div>
+            <h2>Track Map</h2>
+            <p class="hint">Your uploaded tracks appear here immediately after loading.</p>
+          </div>
+          <div class="status-pill">Live</div>
+        </div>
+        <div id="map" class="map-view"></div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel" id="track-form-panel">
+          <div class="panel-title-row">
+            <h2>Track Details</h2>
+          </div>
+          <form id="track-form">
+            <label>Name<input type="text" id="track-name" required /></label>
+            <div class="form-row">
+              <label>Start time<input type="datetime-local" id="track-start" /></label>
+              <label>End time<input type="datetime-local" id="track-end" /></label>
+            </div>
+            <label>Distance (meters)<input type="number" id="track-distance" step="0.1" /></label>
+            <div>
+              <label>Track Details</label>
+              <div id="track-details-box" class="track-details-box">Select a track to view its details here.</div>
+            </div>
+            <div id="track-playback-controls" class="playback-controls">
+              <strong>Track playback</strong>
+              <div class="playback-button-row">
+                <button type="button" id="playback-play" disabled>▶ Play</button>
+                <button type="button" id="playback-pause" disabled>❚❚ Pause</button>
+                <button type="button" id="playback-stop" disabled>■ Stop</button>
+              </div>
+              <div id="playback-status" class="hint">Select a track to enable playback.</div>
+            </div>
+            <textarea id="track-points" style="display:none;"></textarea>
+          </form>
+          <div id="form-message"></div>
+        </section>
+
+        <section class="panel" id="track-list-panel">
+          <div class="panel-title-row">
+            <h2>Track List</h2>
+          </div>
+          <div id="track-list"></div>
+        </section>
+
+        <section class="panel" id="upload-panel">
+          <div class="panel-title-row">
+            <h2>Upload GPS File</h2>
+          </div>
+          <label>Upload GPS File<input type="file" id="track-file" accept=".gpx,.kml,.geojson,.json,.csv" /></label>
+          <div id="file-status" class="hint">GPX, KML, GeoJSON, JSON, CSV</div>
+          <div class="button-row">
+            <button type="button" id="load-track-file">Load File</button>
+            <button type="submit" form="track-form">Save Track</button>
+          </div>
+        </section>
+
+        <section class="panel" id="compare-panel">
+          <div class="panel-title-row">
+            <h2>Compare Tracks</h2>
+          </div>
+          <form id="compare-form">
+            <div class="form-row">
+              <label>Track 1 ID<input type="number" id="compare-track-1" min="1" required /></label>
+              <label>Track 2 ID<input type="number" id="compare-track-2" min="1" required /></label>
+            </div>
+            <button type="submit">Compare</button>
+          </form>
+          <div id="compare-result"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

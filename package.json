@@ -1,0 +1,19 @@
+{
+  "name": "sailspec",
+  "version": "1.0.0",
+  "description": "Plain HTML and Node.js site for SailSpec with PostgreSQL backend",
+  "main": "server.js",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "pg": "^8.11.1",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2"
+  }
+}

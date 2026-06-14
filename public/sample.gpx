@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SailSpec" xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1">
+  <trk>
+    <name>Sample Track with Speed and Wind</name>
+    <trkseg>
+      <trkpt lat="42.890000" lon="-78.900000">
+        <time>2025-06-13T12:00:00Z</time>
+        <speed>12.5</speed>
+        <course>145.0</course>
+        <extensions>
+          <windSpeed>14.2</windSpeed>
+          <windDirection>210</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.888500" lon="-78.894500">
+        <time>2025-06-13T12:05:00Z</time>
+        <speed>15.8</speed>
+        <course>150.5</course>
+        <extensions>
+          <windSpeed>13.6</windSpeed>
+          <windDirection>205</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="42.887000" lon="-78.889000">
+        <time>2025-06-13T12:10:00Z</time>
+        <speed>18.3</speed>
+        <course>152.0</course>
+        <extensions>
+          <windSpeed>12.8</windSpeed>
+          <windDirection>200</windDirection>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

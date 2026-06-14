@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="SailSpec" xmlns="http://www.topografix.com/GPX/1/1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1">
+  <trk>
+    <name>Random Metadata Sample Track</name>
+    <trkseg>
+      <trkpt lat="43.012345" lon="-70.123456">
+        <time>2026-06-13T10:00:00Z</time>
+        <speed>10.8</speed>
+        <course>132.4</course>
+        <extensions>
+          <windSpeed>8.9</windSpeed>
+          <windDirection>195</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.014120" lon="-70.120980">
+        <time>2026-06-13T10:05:00Z</time>
+        <speed>13.2</speed>
+        <course>138.1</course>
+        <extensions>
+          <windSpeed>12.3</windSpeed>
+          <windDirection>203</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.015840" lon="-70.118450">
+        <time>2026-06-13T10:10:00Z</time>
+        <speed>15.7</speed>
+        <course>142.8</course>
+        <extensions>
+          <windSpeed>11.5</windSpeed>
+          <windDirection>210</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.017560" lon="-70.115950">
+        <time>2026-06-13T10:15:00Z</time>
+        <speed>17.1</speed>
+        <course>147.3</course>
+        <extensions>
+          <windSpeed>14.1</windSpeed>
+          <windDirection>218</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.019290" lon="-70.113450">
+        <time>2026-06-13T10:20:00Z</time>
+        <speed>16.4</speed>
+        <course>150.0</course>
+        <extensions>
+          <windSpeed>13.0</windSpeed>
+          <windDirection>225</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.021000" lon="-70.111000">
+        <time>2026-06-13T10:25:00Z</time>
+        <speed>14.9</speed>
+        <course>153.5</course>
+        <extensions>
+          <windSpeed>10.8</windSpeed>
+          <windDirection>230</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.022720" lon="-70.108520">
+        <time>2026-06-13T10:30:00Z</time>
+        <speed>12.6</speed>
+        <course>157.0</course>
+        <extensions>
+          <windSpeed>9.7</windSpeed>
+          <windDirection>235</windDirection>
+        </extensions>
+      </trkpt>
+      <trkpt lat="43.024430" lon="-70.106050">
+        <time>2026-06-13T10:35:00Z</time>
+        <speed>11.3</speed>
+        <course>160.2</course>
+        <extensions>
+          <windSpeed>8.4</windSpeed>
+          <windDirection>240</windDirection>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
